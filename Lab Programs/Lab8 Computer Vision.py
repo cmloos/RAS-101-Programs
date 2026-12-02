@@ -2,7 +2,6 @@ import cv2
 import numpy as np
 import pyttsx3
 import time
-import winsound  # Built-in audio module on Windows
 
 camera = cv2.VideoCapture(1) #Designates video channel 1 as an object named camera
 tts = pyttsx3.init()
