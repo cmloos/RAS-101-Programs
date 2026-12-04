@@ -8,13 +8,13 @@ import cv2
 ### Configuration ###
 ROBOT_MARK = "O"          # robot plays red O's; human plays yellow X's
 HUMAN_MARK = "X"          # (X always moves first, so the human goes first here)
-BlockZLevel = -3
+BlockZLevel = -40
 HoverZ = 20               # height used by CheckCalibration only
 
 CELL_ROBOT_XY = [
-    (325,-38), (325, -90), (325, -137),
-    (310, -25), (310, -80), (310, -130),
-    (255, -25), (255, -80), (255, -130),
+    (325, -35), (325, -85), (325, -135),
+    (310, -35), (310, -85), (310, -135),
+    (255, -35), (255, -85), (255, -135),
 ]
 
 # Rotation of the held O when placing, per cell. Top row (0-2) turned 180.
