@@ -13,7 +13,7 @@ Keys (click the video window first):
 """
 from FinalProjectFunctions import *   # cv2, np, color ranges, CELL_CENTERS_X/Y, HALF, MIN_PIXELS
 
-CAMERA_INDEX = 1   # same channel as the main program
+CAMERA_INDEX = 0   # same channel as the main program
 STEP = 2           # pixels per key press
 
 # Grid = center cell position + spacing between cells

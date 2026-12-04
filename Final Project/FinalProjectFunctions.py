@@ -113,8 +113,8 @@ def IdentifyObjects(passed_frame):
 
     return passed_frame, objects
 
-CELL_CENTERS_X = [364, 476, 588]
-CELL_CENTERS_Y = [110, 214, 327]
+CELL_CENTERS_X = [347, 462, 577]
+CELL_CENTERS_Y = [140, 254, 368]
 HALF = 50          # half-width of the region sampled in each cell
 MIN_PIXELS = 300   # color pixels needed to call a cell occupied
 
