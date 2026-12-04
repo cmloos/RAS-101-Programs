@@ -17,7 +17,7 @@ camera = cv2.VideoCapture(1) #Designates video channel 1 as an object named came
 ### Main Program ###
 try:
     x_offset = 0
-    while x_offset < 40:
+    while x_offset < 100:
         y_offset = 0
         while y_offset < 80:
 
